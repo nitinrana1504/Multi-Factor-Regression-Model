@@ -1,6 +1,6 @@
 # 📊 Factor Attribution Dashboard
 
-An interactive **Streamlit dashboard(https://share.streamlit.io/)** for **multi-factor regression analysis**.  
+An interactive **Streamlit dashboard(https://share.streamlit.io/)** for **multi-factor regression analysis(https://multi-factor-regression-modelgit-7qscrjghg3vgact9dhm5ic.streamlit.app/)**.  
 It helps users upload a time-series dataset, select a target variable, identify key factors, and analyze contributions using **OLS, Ridge, and Lasso regression models**.  
 
 ---
